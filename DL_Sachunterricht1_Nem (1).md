@@ -1,10 +1,14 @@
 <!--
 author: Adrian Nemetschek
 language: de
+import: https://raw.githubusercontent.com/MINT-the-GAP/lia-loot/main/README.md
 -->
 
 # Sachkundeunterricht (Klasse 4) Lernbereich 3: Begegnungen mit Pflanzen und Tieren
 __Aufgabe 1-5__
+
+@Schaufel
+@Giesskanne
 
 ---
 
@@ -49,6 +53,7 @@ Oft wirken die Blätter von Schattenpflanzen dunkler grün als die von Lichtpfla
 [[X]] Sie besitzen mehr Chlorophyll pro Chloroplast, um das Schwachlicht zu nutzen.
 
 ---
+@Erdhaufen
 
 __Aufgabe 5: Strategien im Wald__
 
@@ -57,6 +62,10 @@ Bestimme, welche Pflanze ein sogenannter Frühjahrsblüher ist.
 [[ ]] Sonnenblume 
 [[X]] Buschwindröschen
 [[ ]] Weißer Mauerpfeffer
+
+@EndeErdhaufen
+
+@Erdhaufen.inline(@Energiekiste)
 
 ---
 
@@ -109,11 +118,17 @@ Wie heißt dieser bekannte und [[ gut schmeckende Pilz | gesundheitsfördernde P
 
 ---
 
+@Pflanze
+
 __Aufgabe 10: Pilze richtig transportieren__
 
 Vervollständige die Sätze richtig.
 
 Pilze brauchen auf dem Heimweg [[ (Luft zum Atmen) | Wasser um frisch zu bleiben | Sonnenlicht um sich nicht zu verfärben ]]. Wenn man sie in einer verschlossenen Plastiktüte sammelt, fangen sie an zu [[ wachsen | (schwitzen) | trocknen ]]. Sie können dann sehr schnell [[ (schimmeln) | gären | zerfallen ]] und uns krank machen. Deshalb sammelt man Pilze am besten immer in einem [[ verschließbaren Glas | Rucksack mit Reißverschluss | (luftigen Korb) ]].
+
+@EndePflanze
+
+@Schatztruhe(25; erde; pflanze)
 
 ---
 
@@ -155,7 +170,7 @@ Krause Glucke:  [->[( ![](img/Krause_Glucke_KI.jpg)<!-- style="height:150px" -->
 Quelle: Erstellt mit LLM
 
 ---
-
+@Erdhaufen
 
 __Aufgabe 13: Überwinterungstrategien der Tiere__
 
@@ -177,6 +192,8 @@ data-solution-button="1"-->
 - [    (x)           ( )             ( )        ( ) ] Fledermaus
 - [    ( )           ( )             (x)        ( ) ] Fisch
 - [    ( )           (x)             ( )        ( ) ] Dachs
+
+@EndeErdhaufen
 
 ---
 
@@ -338,6 +355,10 @@ Luchs:  [->[( ![](img/Losung_Luchs_KI.jpg)<!-- style="height:150px" --> )]]
 Quelle: Erstellt mit LLM
 
 ---
+@Erdhaufen
+
+@Pflanze
+
 
 __Aufgabe 20: Tollwutgefahr__
 
@@ -358,3 +379,9 @@ Das Tollwutvirus greift im Körper das Herz und die Lunge an. [[ richtig | (fals
 Ein Kratzer durch ein tollwütiges Tier ist harmlos, solange es nicht zubeißt. [[ richtig | (falsch) ]]
 
 Das Tollwutvirus greift im Körper das Nervensystem an. [[ (richtig) | falsch ]]
+
+@EndePflanze
+
+@EndeErdhaufen
+
+@Schatztruhe(50; erde; pflanze)
