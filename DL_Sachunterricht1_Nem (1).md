@@ -171,7 +171,6 @@ Krause Glucke:  [->[( ![](img/Krause_Glucke_KI.jpg)<!-- style="height:150px" -->
 Quelle: Erstellt mit LLM
 
 ---
-@Erdhaufen
 
 __Aufgabe 13: Überwinterungstrategien der Tiere__
 
@@ -194,8 +193,8 @@ data-solution-button="1"-->
 - [    ( )           ( )             (x)        ( ) ] Fisch
 - [    ( )           (x)             ( )        ( ) ] Dachs
 
+@Erdhaufen
 @EndeErdhaufen
-
 @Erdhaufen.inline(@Energiekiste)
 
 ---
