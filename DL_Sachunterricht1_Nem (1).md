@@ -7,7 +7,7 @@ import: https://raw.githubusercontent.com/MINT-the-GAP/lia-loot/main/README.md
 # Sachkundeunterricht (Klasse 4) Lernbereich 3: Begegnungen mit Pflanzen und Tieren
 __Aufgabe 1-5__
 
-@Ressourcen(2, 2, 2)
+@Ressourcen(2, 2, 10)
 @Schaufel
 @Giesskanne
 
@@ -195,6 +195,8 @@ data-solution-button="1"-->
 - [    ( )           (x)             ( )        ( ) ] Dachs
 
 @EndeErdhaufen
+
+@Erdhaufen.inline(@Energiekiste)
 
 ---
 
