@@ -1066,7 +1066,7 @@ Auf einer betonierten oder geteerten Fläche können Regen und Luft besonders gu
 
 @Schatztruhe(50; erde; pflanze)
 
-__Aufgabe 1: Woraus besteht ein gesunder Boden?__
+__Aufgabe 21: Woraus besteht ein gesunder Boden?__
 
 Gib an, welche Bestandteile alle gemeinsam zu einem gesunden, lebendigen Gartenboden gehören.
 
@@ -1077,7 +1077,7 @@ Gib an, welche Bestandteile alle gemeinsam zu einem gesunden, lebendigen Gartenb
 
 ---
 
-__Aufgabe 2: Warum man nasse Beete nicht betreten soll__
+__Aufgabe 22: Warum man nasse Beete nicht betreten soll__
 
 Entscheide, warum man nach starkem Regen nicht über ein frisch eingesätes Gartenbeet laufen sollte.
 
@@ -1088,7 +1088,7 @@ Entscheide, warum man nach starkem Regen nicht über ein frisch eingesätes Gart
 
 ---
 
-__Aufgabe 3: Wie Felsen zu Erde werden__
+__Aufgabe 23: Wie Felsen zu Erde werden__
 
 Wähle aus, welche natürlichen Einflüsse dazu beitragen, dass große Felsen im Laufe langer Zeit zu winzigen Bodenkörnern zerfallen.
 
@@ -1100,7 +1100,7 @@ Wähle aus, welche natürlichen Einflüsse dazu beitragen, dass große Felsen im
 
 ---
 
-__Aufgabe 4: Woran man fruchtbare Erde erkennt__
+__Aufgabe 24: Woran man fruchtbare Erde erkennt__
 
 Du gräbst im Schulgarten eine Handvoll Erde aus. Sie ist dunkelbraun, locker, krümelig und riecht angenehm erdig. Entscheide dich für die passende Schlussfolgerung.
 
@@ -1112,7 +1112,7 @@ Du gräbst im Schulgarten eine Handvoll Erde aus. Sie ist dunkelbraun, locker, k
 
 @Erdhaufen
 
-__Aufgabe 5: Was ist eigentlich Humus?__
+__Aufgabe 25: Was ist eigentlich Humus?__
 
 Bestimme, welche Erklärung den Begriff __Humus__ richtig beschreibt.
 
@@ -1126,12 +1126,7 @@ Bestimme, welche Erklärung den Begriff __Humus__ richtig beschreibt.
 
 ---
 
-# Sachkundeunterricht (Klasse 4) Lernbereich 3: Entdeckungsreise Boden
-__Aufgabe 6-10__
-
----
-
-__Aufgabe 6: Der Maulwurf – Helfer unter der Erde__
+__Aufgabe 26: Der Maulwurf__
 
 Ergänze den folgenden Text sinnvoll:
 
@@ -1139,7 +1134,7 @@ Manche Menschen ärgern sich über Maulwurfshügel im Rasen, doch eigentlich ist
 
 ---
 
-__Aufgabe 7: Stimmt das über den Regenwurm?__
+__Aufgabe 27: Stimmt das über den Regenwurm?__
 
 Wähle bei jeder Behauptung aus, ob sie richtig oder falsch ist.
 
@@ -1155,7 +1150,7 @@ Regenwürmer atmen nicht mit einer Lunge, sondern nehmen Sauerstoff über ihre f
 
 ---
 
-__Aufgabe 8: Arbeitsteilung beim Laubabbau__
+__Aufgabe 28: Arbeitsteilung beim Laubabbau__
 
 Wähle die passenden Wörter aus, um den Kreislauf vom Herbstlaub zur neuen Erde richtig zu beschreiben.
 
@@ -1163,7 +1158,7 @@ Im Herbst fallen riesige Mengen [[ Steine | (Laub) | Sand ]] auf den Waldboden. 
 
 ---
 
-__Aufgabe 9: Sachaufgabe – Nach dem Wolkenbruch im Park__
+__Aufgabe 29: Sachaufgabe__
 
 Entscheide, welche Erklärungen und Handlungen in der Situation richtig sind.
 
@@ -1176,7 +1171,7 @@ Was sagst du zu dem Müll im Gebüsch? Der Apfelrest verrottet mit der Zeit durc
 
 @Pflanze
 
-__Aufgabe 10: Warum der Boden Luft braucht__
+__Aufgabe 30: Warum der Boden Luft braucht__
 
 Vervollständige die Sätze richtig.
 
@@ -1188,12 +1183,7 @@ Nicht nur über der Erde, sondern auch im Boden gibt es Luft. Sie befindet sich 
 
 ---
 
-# Sachkundeunterricht (Klasse 4) Lernbereich 3: Entdeckungsreise Boden
-__Aufgabe 11-15__
-
----
-
-__Aufgabe 11: Was gehört auf den Komposthaufen?__
+__Aufgabe 31: Was gehört auf den Komposthaufen?__
 
 Wähle alle Dinge aus, die du bedenkenlos auf einen Gartenkompost geben darfst, damit daraus gute Erde entsteht.
 
@@ -1205,19 +1195,21 @@ Wähle alle Dinge aus, die du bedenkenlos auf einen Gartenkompost geben darfst, 
 
 ---
 
-__Aufgabe 12: Bodenarten an ihren Eigenschaften erkennen__
+__Aufgabe 32: Bodenarten an ihren Eigenschaften erkennen__
 
-Ordne jeder Bodenart das passende Alltagsmerkmal zu, indem du die Kacheln in das passende Feld ziehst.
+Ordne jeder Bodenart das passende Alltagsmerkmal zu, indem du die Bilder in das passende Feld ziehst.
 
 <!-- data-show-partial-solution
 data-solution-button="2"
 data-randomize="true" -->
-<span style="font-weight: normal;">Sandboden:</span> [->[( Fühlt sich körnig an, lässt Wasser sehr schnell durchsickern und trocknet rasch aus )]]
-Tonboden: [->[( Fühlt sich feucht sehr klebrig an, lässt sich gut formen und staut Wasser leicht )]]
-Lehmboden: [->[( Ausgewogene Mischung aus groben und feinen Bodenkörnern, speichert Wasser und Luft gut )]] <br>
-Humusboden: [->[( Dunkelbraun bis schwarz, locker, krümelig und besonders reich an Nährstoffen )]]
-Kiesboden: [->[( Besteht überwiegend aus vielen kleinen, rundlichen Steinchen )]]
-Waldboden: [->[( Oben von einer schützenden Schicht aus Laub, Nadeln und Moos bedeckt )]]
+<span style="font-weight: normal;">Sandboden:</span> [->[( ![](img/Sandboden.jpg)<!-- style="height:150px" -->)]]
+Tonboden: [->[( ![](img/Tonboden.jpg)<!-- style="height:150px" -->)]]
+Lehmboden: [->[( ![](img/Lehmboden.jpg)<!-- style="height:150px" -->)]] <br>
+Humusboden: [->[( ![](img/Humusboden.jpg)<!-- style="height:150px" -->)]]
+Kiesboden: [->[( ![](img/Kiesboden.jpg)<!-- style="height:150px" -->)]]
+Waldboden: [->[( ![](img/Waldboden.jpg)<!-- style="height:150px" -->)]]
+
+Quelle: Erstellt mit LLM
 
 ---
 
