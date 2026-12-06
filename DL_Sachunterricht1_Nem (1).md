@@ -548,8 +548,6 @@ Ski-Langlauf: [->[( ![](img/Loipen.jpg)<!-- style="height:150px" -->)]]
 
 Quelle: Erstellt mit LLM
 
----
-
 @Erdhaufen
 
 ---
