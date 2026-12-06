@@ -577,14 +577,14 @@ Ordne jedem Messwert die richtige Beschreibung zu, indem du die Kacheln in das p
 <!-- data-show-partial-solution
 data-solution-button="2"
 data-randomize="true" -->
-<span style="font-weight: normal;">500.000 Rußteilchen pro m³ Luft:</span> [->[( Luft über Industriestädten )]]
-500 Rußteilchen pro m³ Luft: [->[( Saubere Waldluft )]]
-30 t Sauerstoff pro Jahr: [->[( 1 ha Nadelwald )]] <br>
-15 t Sauerstoff pro Jahr: [->[( 1 ha Laubwald )]]
-2–10 t Sauerstoff pro Jahr: [->[( 1 ha Garten- und Ackerland )]]
-Jahres-Sauerstoffbedarf von 11 Menschen: [->[( Eine 100-jährige Eiche )]] <br>
-Bis zur 25-fachen Baumlänge: [->[( Windschutzwirkung auf der windabgekehrten Seite )]]
-3° bis 6°C kühler im Sommer: [->[( Wald im Vergleich zum Freiland )]]
+<span style="font-weight: normal;">500.000 Rußteilchen pro m³ Luft:</span> [->[( ![](img/Industrie.jpg)<!-- style="height:150px" -->)]]
+500 Rußteilchen pro m³ Luft: [->[( ![](img/Laubbwald.jpg)<!-- style="height:150px" -->)]]
+30 t Sauerstoff pro Jahr: [->[( ![](img/Nadelwald.jpg)<!-- style="height:150px" -->)]] <br>
+15 t Sauerstoff pro Jahr: [->[( ![](img/Laubwald2.jpg)<!-- style="height:150px" -->)]]
+2–10 t Sauerstoff pro Jahr: [->[( ![](img/Gartenanlage.jpg)<!-- style="height:150px" -->)]]
+Jahres-Sauerstoffbedarf von 11 Menschen: [->[( ![](img/AlteEiche.jpg)<!-- style="height:150px" -->)]] <br>
+Bis zur 25-fachen Baumlänge: [->[(( ![](img/Waldrand.jpg)<!-- style="height:150px" -->)]]
+3° bis 6°C kühler im Sommer: [->[(( ![](img/WaldFeldVergleich.jpg)<!-- style="height:150px" -->)]]
 
 ---
 
