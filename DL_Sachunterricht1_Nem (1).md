@@ -552,6 +552,8 @@ Quelle: Erstellt mit LLM
 
 @Erdhaufen
 
+---
+
 __Aufgabe 33: Die Funktionen des Waldes__
 
 __Kreuze an__, zu welcher Waldfunktion das jeweilige Beispiel gehört.
