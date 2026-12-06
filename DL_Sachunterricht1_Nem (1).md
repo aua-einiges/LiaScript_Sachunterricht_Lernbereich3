@@ -1215,7 +1215,7 @@ Quelle: Erstellt mit LLM
 
 @Erdhaufen
 
-__Aufgabe 13: Mensch und Boden – Hilfe oder Gefahr?__
+__Aufgabe 33: Mensch und Boden – Hilfe oder Gefahr?__
 
 __Kreuze an__, welche Auswirkung das jeweilige Verhalten auf den Boden hat.
 
@@ -1237,7 +1237,7 @@ data-solution-button="1"-->
 
 ---
 
-__Aufgabe 14: Das „Team Boden“ – Wer übernimmt welche Aufgabe?__
+__Aufgabe 34: Das „Team Boden“ – Wer übernimmt welche Aufgabe?__
 
 Ordne jedem Helfer im Boden seine wichtigste Aufgabe zu, indem du die Kacheln in das passende Feld ziehst.
 
@@ -1253,7 +1253,7 @@ Bodenporen: [->[( Kleine Hohlräume, in denen Wasser und lebenswichtige Luft ges
 
 ---
 
-__Aufgabe 15: Vier Untergründe im Vergleich__
+__Aufgabe 35: Vier Untergründe im Vergleich__
 
 __Kreuze an__, zu welchem Untergrund die jeweilige Beschreibung am besten passt.
 
@@ -1273,12 +1273,7 @@ data-solution-button="1"-->
 
 ---
 
-# Sachkundeunterricht (Klasse 4) Lernbereich 3: Entdeckungsreise Boden
-__Aufgabe 16-20__
-
----
-
-__Aufgabe 16: Drei Boden-Rätsel aus dem Alltag__
+__Aufgabe 36: Drei Boden-Rätsel aus dem Alltag__
 
 __Fülle__ den Lückentext aus.
 
@@ -1296,7 +1291,7 @@ Im Wald fangen zunächst die [[ (Baumkronen) | Baumwurzeln ]] einen Teil des Reg
 
 ---
 
-__Aufgabe 17: Wer frisst was im und am Boden?__
+__Aufgabe 37: Wer frisst was im und am Boden?__
 
 Ordne jedem Tier seine typische Nahrung zu, indem du die Kacheln in das passende Feld ziehst.
 
@@ -1312,7 +1307,7 @@ Fuchs: [->[( Fängt auf Feldern und im Wald vor allem Mäuse, frisst aber auch K
 
 ---
 
-__Aufgabe 18: Warum Boden ein Schatz ist__
+__Aufgabe 38: Warum Boden ein Schatz ist__
 
 __Lies die Abschnitte und beantworte die Fragen dazu.__
 
@@ -1344,7 +1339,7 @@ Um den Boden zu schützen, legen viele Städte statt unnötiger Betonflächen wi
 
 ---
 
-__Aufgabe 19: Ein bodenfreundliches Gemüsebeet anlegen__
+__Aufgabe 39: Ein bodenfreundliches Gemüsebeet anlegen__
 
 Wähle die passenden Wörter aus, um dein eigenes Beet möglichst bodenschonend zu pflegen.
 
@@ -1356,7 +1351,7 @@ Bevor du im Frühling Gemüse aussäst, lockerst du die Erde mit einer Grabegabe
 
 @Pflanze
 
-__Aufgabe 20: Abschluss-Check – Alltagswissen Boden__
+__Aufgabe 40: Abschluss-Check Alltagswissen Boden__
 
 Wähle bei jeder Behauptung aus, ob sie richtig oder falsch ist.
 
@@ -1382,7 +1377,7 @@ Selbst auf einem kleinen Schulhof helfen Entsiegelung, Beete und Bäume dabei, d
 
 @Schatztruhe(50; erde; pflanze)
 
-__Aufgabe 1: Der Boden als Drei-Phasen-Gemisch__
+__Aufgabe 41: Der Boden als Drei-Phasen-Gemisch__
 
 Gib an, warum Fachleute den Boden auch als __Drei-Phasen-Gemisch__ bezeichnen.
 
@@ -1393,7 +1388,7 @@ Gib an, warum Fachleute den Boden auch als __Drei-Phasen-Gemisch__ bezeichnen.
 
 ---
 
-__Aufgabe 2: Was bedeutet „Bodengare“?__
+__Aufgabe 42: Was bedeutet „Bodengare“?__
 
 Entscheide, welcher Bodenzustand als __Bodengare__ bezeichnet wird.
 
@@ -1404,7 +1399,7 @@ Entscheide, welcher Bodenzustand als __Bodengare__ bezeichnet wird.
 
 ---
 
-__Aufgabe 3: Wie unterschiedliche Böden entstehen__
+__Aufgabe 43: Wie unterschiedliche Böden entstehen__
 
 Wähle aus, welche Faktoren beeinflussen, welche Bodenart an einem Ort entsteht.
 
@@ -1416,7 +1411,7 @@ Wähle aus, welche Faktoren beeinflussen, welche Bodenart an einem Ort entsteht.
 
 ---
 
-__Aufgabe 4: Grobboden und Feinboden__
+__Aufgabe 44: Grobboden und Feinboden__
 
 Im Boden kommen unterschiedlich große mineralische Teilchen vor. Entscheide dich für die richtige Zuordnung zum __Feinboden__ (Teilchen kleiner als 2 mm).
 
@@ -1428,7 +1423,7 @@ Im Boden kommen unterschiedlich große mineralische Teilchen vor. Entscheide dic
 
 @Erdhaufen
 
-__Aufgabe 5: Mineralische Bestandteile des Bodens__
+__Aufgabe 45: Mineralische Bestandteile des Bodens__
 
 Bestimme, was zu den __mineralischen (anorganischen)__ Bestandteilen des Bodens gehört.
 
@@ -1442,12 +1437,7 @@ Bestimme, was zu den __mineralischen (anorganischen)__ Bestandteilen des Bodens 
 
 ---
 
-# Sachkundeunterricht (Klasse 4) Lernbereich 3: Boden im Unterricht
-__Aufgabe 6-10__
-
----
-
-__Aufgabe 6: Warum ein aktives Bodenleben so wichtig ist__
+__Aufgabe 46: Warum ein aktives Bodenleben so wichtig ist__
 
 Ergänze den folgenden Text sinnvoll:
 
@@ -1455,7 +1445,7 @@ Bodenorganismen wandeln abgestorbene Pflanzenreste in wertvollen [[ Kies | (Humu
 
 ---
 
-__Aufgabe 7: Erstaunliches über Bodenlebewesen__
+__Aufgabe 47: Erstaunliches über Bodenlebewesen__
 
 Wähle bei jeder Behauptung aus, ob sie richtig oder falsch ist.
 
@@ -1471,7 +1461,7 @@ Unzählige Mikroorganismen leben sogar im Darm von Bodentieren und gelangen mit 
 
 ---
 
-__Aufgabe 8: Regenwürmer, Springschwänze und Mikroorganismen__
+__Aufgabe 48: Regenwürmer, Springschwänze und Mikroorganismen__
 
 Wähle die passenden Wörter aus, um die Arbeit dieser Bodenhelfer richtig zu beschreiben.
 
@@ -1479,7 +1469,7 @@ Der Regenwurm holt sich organisches Material wie Stroh, Gras oder [[ (Laub) | Sc
 
 ---
 
-__Aufgabe 9: Sachaufgabe – Ein Maulwurf im Garten__
+__Aufgabe 49: Sachaufgabe Ein Maulwurf im Garten__
 
 Entscheide, welche Aussagen und Ratschläge in der Situation richtig sind.
 
@@ -1492,7 +1482,7 @@ Hat der Nachbar recht mit den Blumenwurzeln? [[ Ja, Maulwürfe sind reine Pflanz
 
 @Pflanze
 
-__Aufgabe 10: Die Jagdstrategie des Maulwurfs__
+__Aufgabe 50: Die Jagdstrategie des Maulwurfs__
 
 Vervollständige die Sätze über das Leben des Maulwurfs richtig.
 
@@ -1504,12 +1494,7 @@ Maulwürfe leben als [[ Herdentiere | (Einzelgänger) | Zugvögel ]] in weitreic
 
 ---
 
-# Sachkundeunterricht (Klasse 4) Lernbereich 3: Boden im Unterricht
-__Aufgabe 11-15__
-
----
-
-__Aufgabe 11: Gefahren für die kleinen Bodenhelfer__
+__Aufgabe 51: Gefahren für die kleinen Bodenhelfer__
 
 Wähle alle Faktoren aus, die das Bodenleben und damit die Bodenfruchtbarkeit stark gefährden.
 
@@ -1521,7 +1506,7 @@ Wähle alle Faktoren aus, die das Bodenleben und damit die Bodenfruchtbarkeit st
 
 ---
 
-__Aufgabe 12: Boden-Fachbegriffe richtig zuordnen__
+__Aufgabe 52: Boden-Fachbegriffe richtig zuordnen__
 
 Ordne jedem Fachbegriff die passende Erklärung zu, indem du die Kacheln in das passende Feld ziehst.
 
@@ -1539,7 +1524,7 @@ Bodenstruktur (Bodengefüge): [->[( Räumliche Anordnung und Verbindung der Bode
 
 @Erdhaufen
 
-__Aufgabe 13: Bestandteile und Einflussfaktoren des Bodens__
+__Aufgabe 53: Bestandteile und Einflussfaktoren des Bodens__
 
 __Kreuze an__, zu welcher Gruppe der jeweilige Begriff gehört.
 
@@ -1561,7 +1546,7 @@ data-solution-button="1"-->
 
 ---
 
-__Aufgabe 14: Die Profis im Erdreich__
+__Aufgabe 54: Die Profis im Erdreich__
 
 Ordne jedem Lebewesen bzw. jeder Gruppe seine besondere Eigenschaft zu, indem du die Kacheln in das passende Feld ziehst.
 
@@ -1577,7 +1562,7 @@ Recyclingteam im Wald: [->[( Tiere, Pilze und Bakterien verarbeiten jedes Jahr t
 
 ---
 
-__Aufgabe 15: Maßnahmen für den Bodenschutz__
+__Aufgabe 55: Maßnahmen für den Bodenschutz__
 
 __Kreuze an__, zu welchem Bereich des Bodenschutzes die jeweilige Maßnahme passt.
 
@@ -1597,12 +1582,7 @@ data-solution-button="1"-->
 
 ---
 
-# Sachkundeunterricht (Klasse 4) Lernbereich 3: Boden im Unterricht
-__Aufgabe 16-20__
-
----
-
-__Aufgabe 16: Der Boden als knappe Ressource und Klimaschützer__
+__Aufgabe 56: Der Boden als knappe Ressource und Klimaschützer__
 
 __Fülle__ den Lückentext aus.
 
@@ -1616,7 +1596,7 @@ Ein intakter Boden besitzt eine wichtige Filter- und [[ (Pufferfunktion) | Heizf
 
 ---
 
-__Aufgabe 17: Versiegelung und Bodenschutz im Vergleich__
+__Aufgabe 57: Versiegelung und Bodenschutz im Vergleich__
 
 Ordne jedem Begriff die passende Beschreibung zu, indem du die Kacheln in das passende Feld ziehst.
 
@@ -1632,7 +1612,7 @@ Fruchtwechsel und Humusaufbau: [->[( Halten Acker- und Gartenböden dauerhaft le
 
 ---
 
-__Aufgabe 18: Erstaunliche Zahlen rund um den Boden__
+__Aufgabe 58: Erstaunliche Zahlen rund um den Boden__
 
 __Lies die Abschnitte und beantworte die Fragen dazu.__
 
@@ -1665,7 +1645,7 @@ In Österreich wurden pro Tag rund [[11,5]] Hektar Boden verbraucht, wobei rund 
 
 ---
 
-__Aufgabe 19: Bauen ohne den Boden zu ersticken__
+__Aufgabe 59: Bauen ohne den Boden zu ersticken__
 
 Wähle die passenden Wörter aus, um den Unterschied zwischen Bodenverbrauch, Versiegelung und schonendem Bauen zu erklären.
 
@@ -1677,7 +1657,7 @@ Ein Hauptgrund für den starken Bodenverbrauch ist die hohe Nachfrage nach neuen
 
 @Pflanze
 
-__Aufgabe 20: Abschluss-Check – Boden im Unterricht__
+__Aufgabe 60: Boden im Unterricht__
 
 Wähle bei jeder Behauptung aus, ob sie richtig oder falsch ist.
 
