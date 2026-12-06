@@ -1,1 +1,46 @@
+<!--
+author: aua_einiges
+language: de
+version: 1.0.0
+comment: Interaktiver Kurs zum Thema Fische
 
+import: https://raw.githubusercontent.com/MINT-the-GAP/lia-loot/main/README.md
+-->
+
+# Fische
+
+@Ressourcen(2, 2, 2)
+
+Willkommen zum Kurs über Fische! Sammle zuerst deine Werkzeuge ein, um später versteckte Aufgaben freizulegen.
+
+@Schaufel
+
+@Giesskanne
+
+@Lupe
+
+## Äußerer Körperbau des Fisches
+
+__Aufgabe: Äußerer Körperbau des Fisches__
+
+Ordne die Teile des Fisches zum äußeren Körperbau den Nummern zu, indem du die Kacheln in das passende Feld ziehst.
+
+![Äußerer Körperbau des Fisches](IMG/fisch_aeusserer_koerperbau.jpg)
+
+<!-- data-show-partial-solution
+data-solution-button="2"
+data-randomize="true" -->
+<span style="font-weight: normal;">1:</span> [->[( Schwanzflosse )]]
+2: [->[( Fettflosse )]]
+3: [->[( Rückenflosse )]] <br>
+4: [->[( Schuppen )]]
+5: [->[( Seitenlinienorgan )]]
+6: [->[( Auge )]] <br>
+7: [->[( Nase )]]
+8: [->[( Kiemendeckel )]]
+9: [->[( Brustflosse )]] <br>
+10: [->[( Bauchflosse )]]
+11: [->[( Afterflosse )]] <br>
+12: [->[( Schwanz )]]
+13: [->[( Rumpf )]]
+14: [->[( Kopf )]]
