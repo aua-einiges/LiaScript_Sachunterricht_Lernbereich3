@@ -452,7 +452,7 @@ Bestimme, seit welchem Zeitraum die Bedeutung der Wälder als Erholungsraum beso
 
 ---
 
-# Sachkundeunterricht (Klasse 4) Lernbereich 3: Der Wald und seine Funktionen
+# Sachkundeunterricht Lernbereich 3: Der Wald und seine Funktionen
 __Aufgabe 26-30__
 
 ---
@@ -514,7 +514,7 @@ Wenn es regnet, wird ein Teil des Regenwassers schon von den [[ (Baumkronen) | W
 
 ---
 
-# Sachkundeunterricht (Klasse 4) Lernbereich 3: Der Wald und seine Funktionen
+# Sachkundeunterricht Lernbereich 3: Der Wald und seine Funktionen
 __Aufgabe 31-35__
 
 ---
@@ -610,7 +610,6 @@ data-solution-button="1"-->
 
 ---
 
-# Sachkundeunterricht (Klasse 4) Lernbereich 3: Der Wald und seine Funktionen
 __Aufgabe 36-40__
 
 ---
@@ -722,7 +721,7 @@ Große zusammenhängende Wälder in Stadtnähe verbessern durch Luftzirkulation 
 
 @Schatztruhe(50; erde; pflanze)
 
-# Sachkundeunterricht (Klasse 4) Lernbereich 3: Lebensraum Boden
+# Sachkundeunterricht Lernbereich 3: Lebensraum Boden
 __Aufgabe 1-5__
 
 @Ressourcen(2, 2, 2)
