@@ -726,6 +726,7 @@ Große zusammenhängende Wälder in Stadtnähe verbessern durch Luftzirkulation 
 
 @Schatztruhe(50; erde; pflanze)
 
+---
 
 # Sachkundeunterricht Lernbereich 3: Lebensraum Boden
 __Aufgabe 1-5__
