@@ -876,6 +876,15 @@ __Aufgabe 12: Korngrößen der Bodenarten__
 
 Ordne jeder Bodenart die richtige Korngröße aus der Tabelle zu, indem du die Kacheln in das passende Feld ziehst.
 
+<!-- data-type="none" -->
+| Bodenart | Korngröße (Durchmesser) | Merkmale |
+| :--- | :--- | :--- |
+| **Ton** | 0 – 0,002 mm | extrem fein, im feuchten Zustand formbar und klebrig, kaum wasserdurchlässig |
+| **Schluff** | 0,002 – 0,063 mm | fein wie Mehl, fühlt sich zwischen den Fingern samtig-weich an |
+| **Sand** | 0,063 – 2 mm | einzelne Körner mit bloßem Auge sichtbar und spürbar, sehr wasserdurchlässig |
+| **Kies** | 2 – 60 mm | kleine bis mittelgroße Steinchen, speichert kaum Wasser |
+| **Steine** | größer als 60 mm | grobe Gesteinsbrocken, mindestens so groß wie ein Hühnerei |
+
 <!-- data-show-partial-solution
 data-solution-button="2"
 data-randomize="true" -->
@@ -902,11 +911,8 @@ data-solution-button="1"-->
 - [    ( )                 ( )                        ( )                       (x) ] Assel
 - [    ( )                 (x)                        ( )                       ( ) ] Laufkäfer
 - [    ( )                 ( )                        (x)                       ( ) ] Weberknecht
-- [    ( )                 ( )                        ( )                       (x) ] Steinkriecher
 - [    ( )                 (x)                        ( )                       ( ) ] Ohrwurm
 - [    ( )                 ( )                        (x)                       ( ) ] Raubmilbe
-- [    ( )                 ( )                        ( )                       (x) ] Saftkugler
-- [    (x)                 ( )                        ( )                       ( ) ] Fliegenlarve
 - [    ( )                 (x)                        ( )                       ( ) ] Springschwanz
 
 @EndeErdhaufen
@@ -921,7 +927,6 @@ Ordne jeder Pflanze bzw. jedem Pflanzenteil die passende Besonderheit zu, indem 
 data-solution-button="2"
 data-randomize="true" -->
 <span style="font-weight: normal;">Gelber Mauerpfeffer:</span> [->[( Speichert einen Wasservorrat in seinen dickfleischigen Blättern )]]
-Silbergras: [->[( Verhindert mit feinen und schmalen Blättern zu starke Verdunstung )]]
 Kiefer: [->[( Holt sich mit einer starken Pfahlwurzel Wasser aus tieferen Bodenschichten )]] <br>
 Borstgras: [->[( Bildet ein bis zu 80 Zentimeter langes Wurzelwerk )]]
 Sonnenblume: [->[( Wächst am besten in nährstoffreichem Gartenboden und dreht ihre Blüte zur Sonne )]]
