@@ -703,12 +703,6 @@ Etwa [[ ein Viertel | die Hälfte | (zwei Drittel) ]] des jährlichen Möbel- un
 
 ---
 
-@Erdhaufen
-
-@Pflanze
-
----
-
 __Aufgabe 40: Abschluss-Check Waldfunktionen__
 
 Wähle bei jeder Behauptung aus, ob sie richtig oder falsch ist.
@@ -731,6 +725,7 @@ Große zusammenhängende Wälder in Stadtnähe verbessern durch Luftzirkulation 
 
 
 @Schatztruhe(50; erde; pflanze)
+
 
 # Sachkundeunterricht Lernbereich 3: Lebensraum Boden
 __Aufgabe 1-5__
