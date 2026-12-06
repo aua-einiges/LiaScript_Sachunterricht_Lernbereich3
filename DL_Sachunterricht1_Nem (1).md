@@ -572,7 +572,7 @@ data-solution-button="1"-->
 
 __Aufgabe 34: Zahlen rund um Luft, Wind und Klima__
 
-Ordne jedem Messwert die richtige Beschreibung zu, indem du die Kacheln in das passende Feld ziehst.
+Ordne jedem Messwert die richtige Beschreibung zu, indem du die Bilder in das passende Feld ziehst.
 
 <!-- data-show-partial-solution
 data-solution-button="2"
@@ -633,6 +633,20 @@ Im Sommer sind die Lufttemperaturen im Wald durch geringere Sonneneinstrahlung, 
 __Aufgabe 37: Holzarten und ihre Verwendung__
 
 Ordne jeder Holzart ihre typische Verwendung aus dem Text zu.
+---
+Holz ist nicht gleich Holz: Je nachdem, wie hart, elastisch oder widerstandsfähig eine Baumart ist, eignet sie sich für ganz unterschiedliche Zwecke.
+
+**Laubhölzer**
+
+Die Eiche liefert ein besonders hartes, schweres und abnutzungsfestes Holz. Es wird als hochwertiges Bau- und Möbelholz geschätzt. Da es enorme Lasten trägt und starke Schwingungen aushält, baut man daraus traditionell auch Glockentürme. Ebenfalls hart ist das Holz der Rotbuche, es kommt häufig im Innenausbau und im Möbelbau zum Einsatz und eignet sich wegen seiner Robustheit hervorragend für haltbares Holzspielzeug.
+
+Die Esche verbindet zwei besondere Eigenschaften: Ihr Holz ist hart und zugleich sehr elastisch. Früher war es deshalb ein beliebtes Wagnerholz für Wagenräder und Deichseln, heute gilt es als Spezialholz für den Schlittenbau. Das Holz der Birke ist mittelhart und elastisch. Es wird gern zu dünnen Furnieren für Sperrholzplatten verarbeitet, dient wegen seines guten Brennwertes als Kaminholz und liefert mit seinen feinen Zweigen das Material für klassische Reisigbesen.
+
+**Nadelhölzer**
+
+Die Fichte ist weich, elastisch und dennoch fest. Sie bildet das wichtigste Bau- und Konstruktionsholz bei uns und wird außerdem zu alltäglichen Haushaltsgeräten wie Holzlöffeln oder Brotkästen verarbeitet. Auch die Kiefer besitzt weiches, elastisches Holz, das als Bau- und Konstruktionsholz – vor allem aber im Innenausbau – vielfältig genutzt wird.
+
+Unter den Nadelhölzern sticht die Lärche als besonders festes, dekoratives Konstruktionsholz hervor. Weil es selbst unter Wasser eine hohe Widerstandsfähigkeit behält, eignet es sich ideal für den Brückenbau. Das Holz der Tanne ist dagegen etwas spröder und lässt sich sehr leicht spalten. Diese Eigenschaft nutzt man traditionell für Spaltwaren wie Spanschachteln und Spankörbe; zudem wird Tannenholz im Wasserbau eingesetzt.
 
 <!-- data-show-partial-solution
 data-solution-button="2"
@@ -654,15 +668,15 @@ __Lies die Abschnitte und beantworte die Fragen dazu.__
 
 __Wie entsteht der Treibhauseffekt?__
 
-Als Treibhauseffekt wird die globale Erderwärmung bezeichnet. Sie funktioniert ähnlich wie in einem Gewächshaus: Die Glasscheiben lassen sichtbares Sonnenlicht gut hinein, sodass es im Inneren warm wird. Gleichzeitig verhindern die Glasscheiben, dass die Wärme wieder entweicht – das Gewächshaus heizt sich auf. Die Erdatmosphäre, also der „Gasmantel der Erde“, wirkt wie diese Glasscheibe. Sie lässt kurzwelliges, sichtbares Sonnenlicht bis zur Erdoberfläche durch. Die Erde erwärmt sich und strahlt Wärme zurück. Ein Teil dieser Wärme wird von Treibhausgasen wie Kohlenstoffdioxid (CO2) eingefangen, während der Rest in den Weltraum abgegeben wird.
+Als Treibhauseffekt wird die globale Erderwärmung bezeichnet. Sie funktioniert ähnlich wie in einem Gewächshaus: Die Glasscheiben lassen sichtbares Sonnenlicht gut hinein, sodass es im Inneren warm wird. Gleichzeitig verhindern die Glasscheiben, dass die Wärme wieder entweicht – das Gewächshaus heizt sich auf. Die Erdatmosphäre, also der „Gasmantel der Erde“, wirkt wie diese Glasscheibe. Sie lässt kurzwelliges, sichtbares Sonnenlicht bis zur Erdoberfläche durch. Die Erde erwärmt sich und strahlt Wärme zurück. Ein Teil dieser Wärme wird von Treibhausgasen wie Kohlenstoffdioxid (CO₂) eingefangen, während der Rest in den Weltraum abgegeben wird.
 
 __Warum verstärkt sich der Treibhauseffekt?__
 
-Im letzten Jahrhundert hat sich der CO2-Gehalt in der Erdatmosphäre stark erhöht. Dadurch wird immer mehr Wärme daran gehindert, in den Weltraum abzustrahlen. Eine Hauptursache dafür ist die Verbrennung riesiger Mengen fossiler Brennstoffe wie Kohle und Erdöl durch die Industriegesellschaften. Dabei werden große Mengen CO2 freigesetzt.
+Im letzten Jahrhundert hat sich der CO₂-Gehalt in der Erdatmosphäre stark erhöht. Dadurch wird immer mehr Wärme daran gehindert, in den Weltraum abzustrahlen. Eine Hauptursache dafür ist die Verbrennung riesiger Mengen fossiler Brennstoffe wie Kohle und Erdöl durch die Industriegesellschaften. Dabei werden große Mengen CO₂ freigesetzt.
 
 __Wie hilft der Wald dem Klima?__
 
-Gleichzeitig schwächt die weltweite Abholzung großer Waldgebiete genau den natürlichen Helfer gegen den CO2-Anstieg. Wälder binden („fixieren“) nämlich große Mengen CO2 aus der Luft und stellen daraus mithilfe der Fotosynthese organische Grundbausteine her. Eine einzige 100-jährige Eiche verarbeitet jedes Jahr rund 5000 kg CO2 und gibt etwa 4500 kg Sauerstoff ab.
+Gleichzeitig schwächt die weltweite Abholzung großer Waldgebiete genau den natürlichen Helfer gegen den CO₂-Anstieg. Wälder binden („fixieren“) nämlich große Mengen CO₂ aus der Luft und stellen daraus mithilfe der Fotosynthese organische Grundbausteine her. Eine einzige 100-jährige Eiche verarbeitet jedes Jahr rund 5000 kg CO₂ und gibt etwa 4500 kg Sauerstoff ab.
 
 __Fragen__
 
@@ -674,9 +688,9 @@ Sie lässt kurzwelliges, sichtbares [[Sonnenlicht]] zur Erdoberfläche durch.
 Ein Teil der abgestrahlten Wärme wird von Treibhausgasen wie [[Kohlenstoffdioxid]] in der Atmosphäre eingefangen.
 
 Eine Hauptursache für den verstärkten Treibhauseffekt ist die Verbrennung fossiler Brennstoffe wie [[Kohle]] und [[Erdöl]].
-Durch weltweite [[Abholzung]] wird der natürliche Schutz gegen den CO2-Anstieg geschwächt.
-Wälder binden CO2 aus der Luft und stellen daraus mithilfe der [[Fotosynthese]] organische Grundbausteine her.
-Eine 100-jährige [[Eiche]] verarbeitet jährlich etwa [[5000]] kg CO2 und gibt etwa [[4500]] kg Sauerstoff ab.
+Durch weltweite [[Abholzung]] wird der natürliche Schutz gegen den CO₂-Anstieg geschwächt.
+Wälder binden CO₂ aus der Luft und stellen daraus mithilfe der [[Fotosynthese]] organische Grundbausteine her.
+Eine 100-jährige [[Eiche]] verarbeitet jährlich etwa [[5000]] kg CO₂ und gibt etwa [[4500]] kg Sauerstoff ab.
 
 ---
 
@@ -713,9 +727,6 @@ Das Prinzip der Nachhaltigkeit ist in der deutschen Forstwirtschaft erst seit et
 
 Große zusammenhängende Wälder in Stadtnähe verbessern durch Luftzirkulation auch die Luftqualität in Siedlungsgebieten. [[ (richtig) | falsch ]]
 
-@EndePflanze
-
-@EndeErdhaufen
 
 @Schatztruhe(50; erde; pflanze)
 
