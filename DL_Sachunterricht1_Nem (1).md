@@ -556,17 +556,17 @@ __Kreuze an__, zu welcher Waldfunktion das jeweilige Beispiel gehört.
 
 <!-- data-show-partial-solution
 data-solution-button="1"-->
-- [[Schutz]          [Luft und Klima]         [Nutzen]         [Erholung]]
-- [    (x)                 ( )                   ( )               ( ) ] Schutz vor Erdrutschen in Steillagen
-- [    ( )                 ( )                   (x)               ( ) ] Lieferung von Fichtenholz für Dachkonstruktionen
-- [    ( )                 (x)                   ( )               ( ) ] Filtern von Staub und Ruß aus der Luft
-- [    ( )                 ( )                   ( )               (x) ] Spazierengehen und Ruhe genießen auf Naturlehrpfaden
-- [    (x)                 ( )                   ( )               ( ) ] Abbremsen von starkem Wind für landwirtschaftliche Flächen
-- [    ( )                 (x)                   ( )               ( ) ] Bindung von Kohlenstoffdioxid gegen den Treibhauseffekt
-- [    ( )                 ( )                   (x)               ( ) ] Bereitstellung von Rohstoff für die Papierproduktion
-- [    (x)                 ( )                   ( )               ( ) ] Verhindern von Lawinen im Gebirge
-- [    ( )                 (x)                   ( )               ( ) ] Abkühlung der Luft im Sommer um 4° bis 8°C gegenüber Städten
-- [    ( )                 ( )                   ( )               (x) ] Sportliche Bewegung auf einem Trimm-Dich-Pfad
+- [[Schutz] [Luft und Klima] [Nutzen] [Erholung]]
+- [    (x)       ( )           ( )        ( ) ] Schutz vor Erdrutschen in Steillagen
+- [    ( )       ( )           (x)        ( ) ] Lieferung von Fichtenholz für Dachkonstruktionen
+- [    ( )       (x)           ( )        ( ) ] Filtern von Staub und Ruß aus der Luft
+- [    ( )       ( )           ( )        (x) ] Spazierengehen und Ruhe genießen auf Naturlehrpfaden
+- [    (x)       ( )           ( )        ( ) ] Abbremsen von starkem Wind für landwirtschaftliche Flächen
+- [    ( )       (x)           ( )        ( ) ] Bindung von Kohlenstoffdioxid gegen den Treibhauseffekt
+- [    ( )       ( )           (x)        ( ) ] Bereitstellung von Rohstoff für die Papierproduktion
+- [    (x)       ( )           ( )        ( ) ] Verhindern von Lawinen im Gebirge
+- [    ( )       (x)           ( )        ( ) ] Abkühlung der Luft im Sommer um 4° bis 8°C gegenüber Städten
+- [    ( )       ( )           ( )        (x) ] Sportliche Bewegung auf einem Trimm-Dich-Pfad
 
 ---
 
