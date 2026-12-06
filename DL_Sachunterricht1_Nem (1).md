@@ -537,14 +537,16 @@ Ordne jeder Freizeitaktivität die passende Einrichtung im Wald zu, indem du die
 <!-- data-show-partial-solution
 data-solution-button="2"
 data-randomize="true" -->
-<span style="font-weight: normal;">Wandern:</span> [->[( Beschildertes Wegenetz )]]
-Ausruhen: [->[( Ruhebänke )]]
-Trimmen: [->[( Trimm-Dich-Pfad )]] <br>
-Spielen: [->[( Waldspielplätze )]]
-Feiern: [->[( Hütten und Grillplätze )]]
-Reiten: [->[( Reitwege )]] <br>
-Ski-Langlauf: [->[( Loipen )]]
-Über die Natur lernen: [->[( Naturlehrpfade )]]
+<span style="font-weight: normal;">Wandern:</span> [->[( ![](img/Waldwegweiser.jpg)<!-- style="height:150px" -->)]]
+Ausruhen: [->[( ![](img/Ruhebänke.jpg)<!-- style="height:150px" -->)]]
+Trimmen: [->[( ![](img/Trimm-Dich-Weg.jpg)<!-- style="height:150px" -->)]] <br>
+Spielen: [->[( ![](img/Waldspielplatz.jpg)<!-- style="height:150px" -->)]]
+Feiern: [->[( ![](img/Grillplatz.jpg)<!-- style="height:150px" -->)]]
+Reiten: [->[( ![](img/Reitweg.jpg)<!-- style="height:150px" -->)]] <br>
+Ski-Langlauf: [->[( ![](img/Loipen.jpg)<!-- style="height:150px" -->)]]
+Über die Natur lernen: [->[( ![](img/Naturlehrpfad.jpg)<!-- style="height:150px" -->)]]
+
+Quelle: Erstellt mit LLM
 
 ---
 
