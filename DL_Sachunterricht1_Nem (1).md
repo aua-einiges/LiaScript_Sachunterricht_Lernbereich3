@@ -548,8 +548,6 @@ Ski-Langlauf: [->[( ![](img/Loipen.jpg)<!-- style="height:150px" -->)]]
 
 Quelle: Erstellt mit LLM
 
-@Erdhaufen
-
 ---
 
 __Aufgabe 33: Die Funktionen des Waldes__
@@ -569,7 +567,6 @@ data-solution-button="1"-->
 - [    (x)                 ( )                   ( )               ( ) ] Verhindern von Lawinen im Gebirge
 - [    ( )                 (x)                   ( )               ( ) ] Abkühlung der Luft im Sommer um 4° bis 8°C gegenüber Städten
 - [    ( )                 ( )                   ( )               (x) ] Sportliche Bewegung auf einem Trimm-Dich-Pfad
-
 
 ---
 
