@@ -21,11 +21,11 @@ Willkommen zum Kurs über Fische! Sammle zuerst deine Werkzeuge ein, um später 
 
 ## Äußerer Körperbau des Fisches
 
-__Aufgabe: Äußerer Körperbau des Fisches__
+__Aufgabe 1: Äußerer Körperbau des Fisches__
 
 Ordne die Teile des Fisches zum äußeren Körperbau den Nummern zu, indem du die Kacheln in das passende Feld ziehst.
 
-![Äußerer Körperbau des Fisches](IMG/fisch_aeusserer_koerperbau.jpg)
+![Äußerer Körperbau des Fisches](img/Fisch_äußerer_Körperbau.jpg)
 
 <!-- data-show-partial-solution
 data-solution-button="2"
@@ -44,3 +44,28 @@ data-randomize="true" -->
 12: [->[( Schwanz )]]
 13: [->[( Rumpf )]]
 14: [->[( Kopf )]]
+
+---
+
+__Aufgabe 2: Innerer Körperbau des Fisches__
+
+Ordne die Teile des Fisches zum äußeren Körperbau den Nummern zu, indem du die Kacheln in das passende Feld ziehst.
+
+![Äußerer Körperbau des Fisches](img/Fisch_innerer_Körperbau.jpg)
+
+<!-- data-show-partial-solution
+data-solution-button="2"
+data-randomize="true" -->
+<span style="font-weight: normal;">1:</span> [->[( Flossenstrahl )]]
+2: [->[( Rippen )]]
+3: [->[( Wirbelsäule )]] <br>
+4: [->[( Schädel )]]
+5: [->[( Schwimmblase )]]
+6: [->[( Harnblase )]] <br>
+7: [->[( Geschlechtsorgane )]]
+8: [->[( Darm )]]
+9: [->[( Magen )]] <br>
+10: [->[( Niere )]]
+11: [->[( Leber )]] <br>
+12: [->[( Herz )]]
+13: [->[( Kiemen )]]
