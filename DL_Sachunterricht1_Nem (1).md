@@ -698,7 +698,7 @@ __Aufgabe 39: Holz als Rohstoff und Papierverbrauch__
 
 Wähle die passenden Wörter aus, um die Aussagen zum Rohstoff Holz richtig zu ergänzen.
 
-Holz ist ein stetig [[ (nachwachsender) | begrenzter | künstlicher ]] und wiederverwertbarer Rohstoff. Als Bauholz wird in Deutschland vorwiegend [[ Laubholz | (Nadelholz) | Tropenholz ]] genutzt – das mit Abstand meistverwendete Bauholz ist [[ Eichenholz | (Fichtenholz) | Birkenholz ]]. Im Möbelbau und Innenausbau setzt man dagegen überwiegend harte [[ (Laubhölzer) | Nadelhölzer | Sträucher ]] wie Buche und Eiche ein; das häufigste Stuhlholz ist die [[ Tanne | (Buche) | Kiefer ]].
+Holz ist ein stetig [[ (nachwachsender) | begrenzter | künstlicher ]] und wiederverwertbarer Rohstoff. Als Bauholz wird in Deutschland vorwiegend [[ Laubholz | (Nadelholz) | Tropenholz ]] genutzt, das mit Abstand meistverwendete Bauholz ist [[ Eichenholz | (Fichtenholz) | Birkenholz ]]. Im Möbelbau und Innenausbau setzt man dagegen überwiegend harte [[ (Laubhölzer) | Nadelhölzer | Sträucher ]] wie Buche und Eiche ein; das häufigste Stuhlholz ist die [[ Tanne | (Buche) | Kiefer ]].
 Etwa [[ ein Viertel | die Hälfte | (zwei Drittel) ]] des jährlichen Möbel- und Bauholzverbrauchs in Deutschland stammen aus der heimischen Forstwirtschaft. Für die Papierproduktion wird viel Holz bzw. [[ (Zellstoff) | Kunststoff | Humus ]] aus [[ Afrika und Asien | (Skandinavien und Nordamerika) | Australien und Südamerika ]] importiert. Der jährliche Papierverbrauch pro Person in Deutschland stieg von etwa [[ (30 kg) | 300 kg | 3 kg ]] im Jahr 1950 auf rund [[ 80 kg | 125 kg | (225 kg) ]] im Jahr 2001.
 
 ---
@@ -706,6 +706,8 @@ Etwa [[ ein Viertel | die Hälfte | (zwei Drittel) ]] des jährlichen Möbel- un
 @Erdhaufen
 
 @Pflanze
+
+---
 
 __Aufgabe 40: Abschluss-Check Waldfunktionen__
 
