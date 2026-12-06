@@ -723,9 +723,6 @@ Das Prinzip der Nachhaltigkeit ist in der deutschen Forstwirtschaft erst seit et
 
 Große zusammenhängende Wälder in Stadtnähe verbessern durch Luftzirkulation auch die Luftqualität in Siedlungsgebieten. [[ (richtig) | falsch ]]
 
-
-@Schatztruhe(50; erde; pflanze)
-
 ---
 
 # Sachkundeunterricht Lernbereich 3: Lebensraum Boden
